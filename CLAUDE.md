@@ -22,6 +22,8 @@ updated: 2026-08-15
 
 # Traktion — Single Source of Truth
 
+> **Hinweis von Eurofleet (30.12.2026):** Für dieses Projekt liegt eine offene Aufgabe in Sharefyx (Tags `eurofleet`, `hinweis`). Bitte beim nächsten Arbeiten ansehen.
+
 > **Fabric-Mod.** Ein Zugnetz ist kein Fahrzeug, sondern ein Betrieb.
 > Wahrheit steht in `TRAKTION_OVERALL_PLAN.md`. Diese Datei ist der Einstieg dorthin.
 
